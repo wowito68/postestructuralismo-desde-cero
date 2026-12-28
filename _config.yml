@@ -1,0 +1,35 @@
+title: Postestructuralismo desde Cero
+description: Signo, diferencia, discurso, poder y sujeto, de Saussure y Nietzsche a Derrida, Foucault y Deleuze, con lecturas comentadas y experimentos en Python.
+theme: just-the-docs
+url: https://wowito68.github.io
+baseurl: /postestructuralismo-desde-cero
+lang: es
+search_enabled: true
+color_scheme: light
+aux_links:
+  Portafolio: https://wowito68.github.io/
+  Todos los cursos: https://wowito68.github.io/#cursos
+  GitHub: https://github.com/wowito68/postestructuralismo-desde-cero
+nav_external_links:
+  - title: "Curso de visión artificial"
+    url: https://wowito68.github.io/vision-desde-cero/
+    opens_in_new_tab: false
+  - title: "Curso de neurocomputación"
+    url: https://wowito68.github.io/neuro-desde-cero/
+    opens_in_new_tab: false
+  - title: "Curso de topología computacional"
+    url: https://wowito68.github.io/topologia-desde-cero/
+    opens_in_new_tab: false
+  - title: "Curso de sistemas dinámicos"
+    url: https://wowito68.github.io/dinamicos-desde-cero/
+    opens_in_new_tab: false
+  - title: "Curso de teoría de categorías"
+    url: https://wowito68.github.io/categorias-desde-cero/
+    opens_in_new_tab: false
+  - title: "Curso de filosofía de la mente"
+    url: https://wowito68.github.io/mente-desde-cero/
+    opens_in_new_tab: false
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
